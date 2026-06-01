@@ -1,0 +1,19 @@
+{
+  "nosotros": [{"id":1,"titulo":"Centro de Negocios Santiago","descripcion":"Institución orientada a apoyar a micro, pequeñas y medianas empresas mediante asesorías, capacitaciones, diagnóstico empresarial, innovación y redes de apoyo.","mision":"Fortalecer la gestión, sostenibilidad y crecimiento de los negocios atendidos."}],
+  "servicios": [
+    {"id":1,"titulo":"Asesoría Empresarial","descripcion":"Acompañamiento personalizado para mejorar la administración, ventas y gestión del negocio.","imagen":"https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=70"},
+    {"id":2,"titulo":"Marketing Digital","descripcion":"Orientación para mejorar la presencia digital, redes sociales y estrategias de promoción.","imagen":"https://images.unsplash.com/photo-1557838923-2985c318be48?auto=format&fit=crop&w=900&q=70"},
+    {"id":3,"titulo":"Finanzas y Administración","descripcion":"Apoyo en costos, presupuestos, formalización, planificación financiera y toma de decisiones.","imagen":"https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=70"},
+    {"id":4,"titulo":"Innovación y Sostenibilidad","descripcion":"Capacitaciones y herramientas para optimizar procesos, incorporar tecnología y proyectar crecimiento.","imagen":"https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=70"}
+  ],
+  "faq": [
+    {"id":1,"pregunta":"¿Quiénes pueden acceder al Centro de Negocios?","respuesta":"Personas emprendedoras, microempresas, pequeñas y medianas empresas que busquen apoyo para mejorar su gestión."},
+    {"id":2,"pregunta":"¿Las asesorías tienen costo?","respuesta":"Los servicios del Centro de Negocios SERCOTEC son gratuitos para los usuarios atendidos."},
+    {"id":3,"pregunta":"¿Cómo puedo solicitar una asesoría?","respuesta":"Puedes usar el formulario de contacto de esta landing page o escribir al correo centro.santiago@centrossercotec.cl."}
+  ],
+  "testimonios": [
+    {"id":1,"nombre":"María González","cargo":"Emprendedora","mensaje":"El acompañamiento me ayudó a ordenar mis finanzas y definir mejores metas para mi negocio."},
+    {"id":2,"nombre":"Juan Pérez","cargo":"Dueño de pyme","mensaje":"Gracias a las asesorías pude mejorar mi presencia digital y aumentar mis consultas."},
+    {"id":3,"nombre":"Camila Rojas","cargo":"Comerciante","mensaje":"El equipo entrega orientación clara, cercana y muy útil para tomar mejores decisiones."}
+  ]
+}
